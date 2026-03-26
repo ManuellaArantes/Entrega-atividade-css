@@ -1,0 +1,59 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+/* Fundo verde no container */
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+    color: white; /* Cor para todos os textos dentro do container */
+}
+
+/* Fundo Hexa e Alinhamento */
+.cabecalho {
+    background-color: #64ffd0;
+    text-align: center;
+    padding: 10px; /* Adicionado para não ficar muito "espremido" */
+}
+
+.title {
+    color: #8bd7f5; 
+    font-weight: bold;
+    font-size: 32px;
+    margin: 10px 0; /* espaçamento */
+}
+
+/*  Subtítulo específico */
+.subtitle {
+    color: #f7a7e5; 
+}
+
+/*  Fundo do conteúdo e 7. Cor do texto específica da div conteudo */
+.conteudo {
+    background-color: #f0f0f0; /* Cor de preferência (clara para contrastar com o rosa) */
+    color: #333; /* Cor dos textos dentro da div conteudo */
+    padding: 20px;
+    margin-top: 15px;
+}
+
+/* --- DESAFIO --- */
+/* Somente elementos 'p' que sejam filhos diretos da div 'conteudo' */
+.conteudo > p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+/* --- DESAFIO PLUS --- */
+/* terceiro parágrafo: cor roxa e subscrito */
+
+.conteudo p:nth-of-type(3) {
+    color: purple;
+    vertical-align: sub;
+    font-size: 20px; 
+}
+
+/* --- DESAFIO PLUS 2  --- */
+@media (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6; /* Lightblue */
+    }
+}
